@@ -12,9 +12,8 @@ hero:
 
 profile:
   align: right
-  image: profile_pic.jpg
+  image: portrait.jpg
   image_circular: false
-  caption: Kitt Peak, February 2025, during a DESI support observer shift.
   more_info: >
     <p>Denys Wilkinson Building</p>
     <p>Keble Road, Oxford OX1 3RH</p>
