@@ -15,10 +15,16 @@ repos:
     description: EFTofLSS predictions for biased tracers in redshift space. The code behind the PyBird-JAX paper.
     language: Python
 
-  - name: pybird_model_independent
+  - name: upanda
     owner: alexander-reeves
-    url: https://github.com/alexander-reeves/pybird_model_independent
-    description: Model-independent emulation of one-loop galaxy power spectra, built on PyBird.
+    url: https://github.com/alexander-reeves/upanda
+    description: UPanda, cosmological likelihoods for fast inference (Planck, ACT, DESI, supernovae, 3x2pt) in NumPy or differentiable JAX, fed by neural-network emulators, with one interface to several samplers.
+    language: Python
+
+  - name: hzpost
+    owner: alexander-reeves
+    url: https://github.com/alexander-reeves/hzpost
+    description: A reusable posterior on the expansion history H(z), so any model that predicts H(z) can be tested against CMB, DESI BAO, 3x2pt, RSD and supernovae without running those likelihoods.
     language: Python
 
   - name: planck_compressed
